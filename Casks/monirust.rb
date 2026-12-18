@@ -2,8 +2,8 @@
 # fills in the version and checksum below and pushes the result to the tap.
 # Edit this file, not the copy in the tap.
 cask "monirust" do
-  version "0.2.0"
-  sha256 "814d77e9860931a35ce2de89a49f27f18389ada7c0550f5e79b5e9d6f1a55d5b"
+  version "0.3.0"
+  sha256 "b61fea79d14ab54150e772c4816f5c952381cae3c39d9d1d67c09baac574aa06"
 
   url "https://github.com/alberba/monirust/releases/download/v#{version}/monirust.zip"
   name "monirust"
