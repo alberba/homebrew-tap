@@ -2,8 +2,8 @@
 # fills in the version and checksum below and pushes the result to the tap.
 # Edit this file, not the copy in the tap.
 cask "monirust" do
-  version "0.1.0"
-  sha256 "2f7e28da7609d510688f08dc7113b08381b5af376a98c4e5999341e0d7ec7650"
+  version "0.2.0"
+  sha256 "814d77e9860931a35ce2de89a49f27f18389ada7c0550f5e79b5e9d6f1a55d5b"
 
   url "https://github.com/alberba/monirust/releases/download/v#{version}/monirust.zip"
   name "monirust"
@@ -15,9 +15,12 @@ cask "monirust" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on :macos
 
   app "monirust.app"
+  # CLI inside the app bundle.
+  binary "#{appdir}/monirust.app/Contents/MacOS/monirust-cli"
 
   # The app has an ad hoc signature, not a Developer ID, so Gatekeeper would
   # refuse to open it while it carries the quarantine Homebrew puts on every
